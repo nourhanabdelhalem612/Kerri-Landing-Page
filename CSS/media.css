@@ -1,0 +1,11 @@
+
+@media (max-width: 767px){
+    .home h1{
+    font-size: 30px;
+    }
+    .nav-tabs .nav-link{
+        font-size: 12px;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
