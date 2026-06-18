@@ -3,7 +3,6 @@
     --main-color: #E65F78;
     --grey-bg: #F1F1F1;
 }
-
 h1,
 h2,
 h3,
@@ -79,7 +78,7 @@ p{
     display: flex;
     justify-content: center;
     align-items: center;
-    z-index: 9999;
+    z-index: 1029;
 }
 .settings i{
     font-size: 25px;
